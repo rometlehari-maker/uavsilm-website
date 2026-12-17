@@ -1,0 +1,8 @@
+# Every change needs the owner's review before it can reach main
+# (with the "Require review from Code Owners" rule switched on in the
+# repository's ruleset). The listed paths are repeated so the intent is clear even if
+# the first line is ever narrowed.
+*                                   @rometlehari-maker
+
+/.github/                           @rometlehari-maker
+/*.html                             @rometlehari-maker

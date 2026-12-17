@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.uavsilm.eu/buteo.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://www.uavsilm.eu/images/render_top.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/perspective.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/buteo_side.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/buteo_top.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/buteo_rear.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/buteo_low.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/buteo_photo_perspective.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/buteo_photo_top.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.uavsilm.eu/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://www.uavsilm.eu/images/buteo_card_cutout.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_window.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.uavsilm.eu/monedula.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_window.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_camera.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_side.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_top.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_rear.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_exploded.webp</image:loc></image:image>
+  </url>
+</urlset>
